@@ -1,0 +1,195 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    height: 200vh;
+    background: url(tabuleiro-2.png) no-repeat center/cover, linear-gradient(to top, rgb(255, 255, 255), #000) ; 
+    scroll-behavior: smooth;
+  }
+
+  header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    position: absolute;
+    width: 100%;
+   position: fixed;
+}
+
+header h1{
+    color: white; 
+    font-size: 40px;
+    padding-left: 15px;
+}
+
+header nav{
+    display: flex;
+    gap: 10px; /*espaçamento*/
+    
+}
+
+header nav a{
+    color: white; 
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 8px 18px;
+    border-radius: 99px;
+    z-index: 100;
+}
+
+header nav a.inicial{
+    background-color: rgba(0, 0, 0, 0.527);
+    border: 1.5px solid white;
+}
+header nav a.inicial:hover{
+  background-color: rgba(0, 0, 0, 0.700);
+}
+
+header nav a:hover{
+    background-color: rgba(0, 0, 0, 0.527);
+    border: 1.5px solid white;
+}
+
+header nav:hover > a:not(:hover){
+    background:none; /*efeito novo*/
+    border: none;
+}
+
+.logo{
+  text-decoration: none;
+}
+
+#rei{
+  position: absolute;
+  bottom: 6%;
+  left: 40%;
+  width: 340px;
+}
+
+#peao-branco{
+  position: absolute;
+  bottom: 57%;
+  left: 65%;
+}
+
+#bispo-branco{
+  position: absolute;
+  bottom: 50%;
+  left: 26%;
+}
+
+#rainha-preta{
+  position: absolute;
+  bottom: 48%;
+  left: 53%;
+}
+
+#peao-preto1{
+  position: absolute;
+  bottom: 27%;
+  left: 23%;
+}
+
+#peao-preto2{
+  position: absolute;
+  bottom: 75%;
+  left: 50%;
+}
+
+#bispo-branco2{
+  position: absolute;
+  bottom: 30%;
+  left: 64%;
+}
+
+#peao-branco-blur{
+  position: absolute;
+  bottom: 35%;
+  left: 38%;
+  filter: blur(4px);
+}
+
+#peao-preto-blur{
+  position: absolute;
+  bottom: 17%;
+  left: 72%;
+  filter: blur(3px);
+}
+
+.peca {
+  position: absolute;
+  animation: flutuar 4s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-25px); }
+  100% { transform: translateY(0); }
+}
+
+
+/*tamanho pecas*/
+#peao-branco-img{
+  width: 120px;
+}
+
+#bispo-branco-img{
+  width: 160px;
+}
+
+#rainha-preta-img{
+  width: 195px;
+}
+
+#peao-preto1-img{
+  width: 165px;
+}
+
+#peao-preto2-img{
+  width: 90px;
+}
+
+#peao-preto-blur-img{
+  width: 65px;
+}
+
+#bispo-branco2-img{
+  width: 180px;
+}
+
+#peao-branco-blur-img{
+  width: 60px;
+}
+
+/*botao jogar*/
+
+.div-btn{
+  position: absolute;
+  bottom: -93%;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: transform 0.5s ease;
+}
+
+#btn-jogar {
+  opacity: 0;
+  visibility: hidden; /* escondido, mas ocupa espaço certo */
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+  margin: 50px auto;
+  padding: 15px 30px;
+  font-size: 30px;
+  background: #ffffff60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  font-weight: 700;
+  box-shadow: 6px 8px 10px rgb(212, 211, 211);
+}
+
+.div-btn:hover{
+  transform: translate(-50%, -5%) scale(1.15);
+}
